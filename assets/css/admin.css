@@ -1,0 +1,7 @@
+.qcm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; margin: 20px 0; }
+.qcm-card { background: #fff; border: 1px solid #c3c4c7; padding: 0 20px 10px; }
+.qcm-field label { display: block; font-weight: 600; margin-bottom: 4px; }
+.qcm-field legend { font-weight: 600; margin-bottom: 6px; }
+.qcm-field .description { display: block; }
+label.qcm-inline { display: inline-block; font-weight: 400; margin: 0 14px 6px 0; }
+fieldset.qcm-field { margin: 12px 0; }
